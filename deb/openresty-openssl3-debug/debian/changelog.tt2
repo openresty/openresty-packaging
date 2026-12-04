@@ -1,3 +1,9 @@
+openresty-openssl3-debug (3.5.10-1~[% distro %]1) [% distro %]; urgency=high
+
+  * upgraded OpenResty to 3.5.10.
+
+ -- OpenResty Admin <admin@openresty.com>  Fri, 4 Dec 2026 09:11:02 +0800
+
 openresty-openssl3-debug (3.5.9-1~[% distro %]1) [% distro %]; urgency=high
 
   * upgraded OpenResty to 3.5.9.

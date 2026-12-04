@@ -1,5 +1,5 @@
 Name:               openresty-openssl3-debug
-Version:            3.5.9
+Version:            3.5.10
 Release:            1%{?dist}
 Summary:            OpenSSL library for OpenResty
 
@@ -145,6 +145,8 @@ rm -rf %{buildroot}
 
 
 %changelog
+* Fri Dec 4 2026 Yichun Zhang (agentzh) 3.5.10-1
+- upgraded OpenSSL to 3.5.10.
 * Fri Oct 23 2026 Yichun Zhang (agentzh) 3.5.9-1
 - upgraded OpenSSL to 3.5.9.
 * Tue Sep 1 2026 Yichun Zhang (agentzh) 3.5.8-1
