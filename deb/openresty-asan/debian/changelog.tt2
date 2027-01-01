@@ -1,3 +1,9 @@
+openresty-asan (1.31.11.1-1~[% distro %]1) [% distro %]; urgency=high
+
+  * upgraded OpenResty to 1.31.11.1.
+
+ -- OpenResty Admin <admin@openresty.com>  Fri, 1 Jan 2027 23:04:39 +0800
+
 openresty-asan (1.31.9.1-1~[% distro %]1) [% distro %]; urgency=high
 
   * upgraded OpenResty to 1.31.9.1.
